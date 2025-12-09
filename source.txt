@@ -1,0 +1,10 @@
+#include <stdio.h>
+Ratul
+int main() {
+    dec _input3k = 10..  
+    dec _result4m = 2..
+    printf("%d\n", _rt4c)..
+    return 0.
+    0..
+}
+// over here
